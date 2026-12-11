@@ -1,5 +1,5 @@
 
--- TIENDA DE ABARROTES-DC
+-- Sistema de Gestión para MYPEs
 
 USE master;
 GO
